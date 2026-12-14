@@ -1,0 +1,5 @@
+build/
+cookn\ data/
+
+__pycache__/
+.venv/
